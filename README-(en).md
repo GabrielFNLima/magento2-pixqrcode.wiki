@@ -76,7 +76,7 @@ bin/magento module:enable GFNL_PixQrCode
 bin/magento setup:upgrade
 ```
 
-## Configuração
+## Configuration
 
 To access the configuration settings for the Pix payment method in Magento, 
 go to ***Stores > Configuration > Sales > Payment Methods > Pix***
