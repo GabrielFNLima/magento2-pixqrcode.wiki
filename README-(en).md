@@ -1,4 +1,5 @@
 # Pix QR Code
+[<img alt="PWA STUDIO READY" src="https://img.shields.io/badge/PWA%20STUDIO-READY-purple">](https://github.com/GabrielFNLima/pwastudio-magento2-pixqrcode)
 
 This module is a payment method that generates a static QR Code with the order amount for the customer when completing the purchase.
 
@@ -75,6 +76,10 @@ bin/magento module:enable GFNL_PixQrCode
 ```bash
 bin/magento setup:upgrade
 ```
+
+## PWA Studio
+
+This module has an extension for PWA Studio (Venia). To learn more about how to install it, please visit the repository at [this link](https://github.com/GabrielFNLima/pwastudio-magento2-pixqrcode).
 
 ## Configuration
 
