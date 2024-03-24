@@ -38,7 +38,7 @@ The module has a dependency on the [chillerlan/php-qrcode](https://github.com/ch
 To add this package to Magento manually, execute the following command:
 
 ```bash
-composer require chillerlan/php-qrcode 
+composer require chillerlan/php-qrcode:4.4.1
 ```
 
 Make sure you are running the command in the root directory of your Magento project.
